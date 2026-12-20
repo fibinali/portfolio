@@ -48,7 +48,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
                 alt={`${project.name} preview left`}
                 loading="lazy"
                 onClick={prev}
-                className="h-56 w-28 -translate-x-14 -rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:-translate-x-24 sm:rounded-[22px]"
+                className="h-56 w-28 shrink-0 -translate-x-10 -rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:-translate-x-16 sm:rounded-[22px]"
               />
             )}
 
@@ -56,7 +56,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
               type="button"
               onClick={() => setLightboxOpen(true)}
               aria-label={`Expand ${project.name} screenshot`}
-              className="group/phone relative z-10 h-[320px] w-44 overflow-hidden rounded-[24px] border-[3px] border-[var(--accent-primary)] bg-[var(--bg-primary)] shadow-2xl transition-transform duration-300 hover:scale-[1.03] sm:h-[350px] sm:w-48 sm:rounded-[26px]"
+              className="group/phone relative z-10 h-[320px] w-44 shrink-0 overflow-hidden rounded-[24px] border-[3px] border-[var(--accent-primary)] bg-[var(--bg-primary)] shadow-2xl transition-transform duration-300 hover:scale-[1.03] sm:h-[350px] sm:w-48 sm:rounded-[26px]"
             >
               <img
                 src={shots[index]}
@@ -75,7 +75,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
                 alt={`${project.name} preview right`}
                 loading="lazy"
                 onClick={next}
-                className="h-56 w-28 translate-x-14 rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:translate-x-24 sm:rounded-[22px]"
+                className="h-56 w-28 shrink-0 translate-x-10 rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:translate-x-16 sm:rounded-[22px]"
               />
             )}
           </div>
