@@ -48,7 +48,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
                 alt={`${project.name} preview left`}
                 loading="lazy"
                 onClick={prev}
-                className="h-56 w-28 shrink-0 -translate-x-10 -rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:-translate-x-16 sm:rounded-[22px]"
+                className="absolute left-4 h-56 w-28 -rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-70 shadow-xl transition-all duration-300 hover:opacity-95 sm:left-10 sm:h-72 sm:w-36 sm:rounded-[22px]"
               />
             )}
 
@@ -75,7 +75,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
                 alt={`${project.name} preview right`}
                 loading="lazy"
                 onClick={next}
-                className="h-56 w-28 shrink-0 translate-x-10 rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:translate-x-16 sm:rounded-[22px]"
+                className="absolute right-4 h-56 w-28 rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-70 shadow-xl transition-all duration-300 hover:opacity-95 sm:right-10 sm:h-72 sm:w-36 sm:rounded-[22px]"
               />
             )}
           </div>
