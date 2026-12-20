@@ -26,7 +26,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
         <div
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
-          className="relative flex h-[420px] w-full items-center justify-center overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-4"
+          className="relative flex h-[380px] w-full items-center justify-center overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-4 sm:h-[420px]"
           style={{
             backgroundImage: `radial-gradient(circle at 80% 20%, ${project.accentColor}28, transparent 55%)`,
           }}
@@ -41,14 +41,14 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
           </button>
 
           {/* 3-Screen Fanned / Overlapping Stack */}
-          <div className="relative flex h-[360px] w-full items-center justify-center">
+          <div className="relative flex h-[340px] w-full items-center justify-center sm:h-[360px]">
             {shots.length > 1 && (
               <img
                 src={shots[(index + 1) % shots.length]}
                 alt={`${project.name} preview left`}
                 loading="lazy"
                 onClick={prev}
-                className="h-64 w-32 -translate-x-20 -rotate-6 cursor-pointer rounded-[22px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:-translate-x-24 sm:h-72 sm:w-36"
+                className="h-56 w-28 -translate-x-14 -rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:-translate-x-24 sm:rounded-[22px]"
               />
             )}
 
@@ -56,7 +56,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
               type="button"
               onClick={() => setLightboxOpen(true)}
               aria-label={`Expand ${project.name} screenshot`}
-              className="group/phone relative z-10 h-72 w-36 overflow-hidden rounded-[26px] border-[3px] border-[var(--accent-primary)] bg-[var(--bg-primary)] shadow-2xl transition-transform duration-300 hover:scale-[1.03] sm:h-80 sm:w-40"
+              className="group/phone relative z-10 h-[320px] w-44 overflow-hidden rounded-[24px] border-[3px] border-[var(--accent-primary)] bg-[var(--bg-primary)] shadow-2xl transition-transform duration-300 hover:scale-[1.03] sm:h-[350px] sm:w-48 sm:rounded-[26px]"
             >
               <img
                 src={shots[index]}
@@ -75,7 +75,7 @@ const ProjectMockup: React.FC<{ project: Project }> = ({ project }) => {
                 alt={`${project.name} preview right`}
                 loading="lazy"
                 onClick={next}
-                className="h-64 w-32 translate-x-20 rotate-6 cursor-pointer rounded-[22px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:translate-x-24 sm:h-72 sm:w-36"
+                className="h-56 w-28 translate-x-14 rotate-6 cursor-pointer rounded-[20px] border-2 border-[var(--border-strong)] object-cover object-top opacity-75 shadow-xl transition-all duration-300 hover:opacity-95 sm:h-72 sm:w-36 sm:translate-x-24 sm:rounded-[22px]"
               />
             )}
           </div>
